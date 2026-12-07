@@ -16,11 +16,11 @@ const roles = [
       'Brought a commercial unit online end to end: worked up in the roof space to connect the building\'s existing coax from the unit to the electrical room, installed the ISP modem and router, and patched electrical-room Ethernet ports through to a switch serving the wired clients in a second room.',
       'Built an Ethernet link-tester utility to trace unlabeled wall outlets to their electrical-room ports, mapping every outlet to its port one by one.',
       'Built and launched the company website, ameri-tide.com (Astro on Vercel), with per-service Microsoft Bookings links, a Sanity CMS blog staff publish to, and a test gate that blocks failing deploys; moved the domain\'s DNS off the old host.',
-      'Administer Microsoft Entra ID: users, licenses, groups and admin roles, with MFA enforced on staff sign-ins.',
+      'Administer Microsoft Entra ID: users, licenses, groups and admin roles.',
       'Set up Microsoft Bookings with each staff member\'s calendar and availability so clients book meetings online.',
       'Administer Microsoft 365 for the firm, including a SharePoint site with a Loans list and Loan Files library for tracking loans.',
     ],
-    tools: ['VLANs', 'WPA3-Enterprise', 'RADIUS', 'Structured cabling', 'Microsoft 365', 'Entra ID', 'MFA', 'Microsoft Bookings', 'SharePoint', 'Zapier', 'Astro', 'Vercel', 'Sanity CMS', 'DNS', 'Node.js'],
+    tools: ['VLANs', 'WPA3-Enterprise', 'RADIUS', 'Structured cabling', 'Microsoft 365', 'Entra ID', 'Microsoft Bookings', 'SharePoint', 'Zapier', 'Astro', 'Vercel', 'Sanity CMS', 'DNS', 'Node.js'],
   },
 ]
 
