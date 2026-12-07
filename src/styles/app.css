@@ -462,6 +462,22 @@ nav a {
   padding-left:8px;
   margin-top:20px;
 }
+.xp-tools {
+  list-style:none;
+  padding:0;
+  margin:32px 0 0;
+  max-width:62ch;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.xp-tools li {
+  padding:4px 10px;
+  border:1px solid var(--line);
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+  color:var(--muted);
+}
 .contact {
   border-top:1px solid var(--line);
 }

@@ -52,7 +52,10 @@ test('experience content survives verbatim', () => {
     'Advise on and implement network solutions that deliver reliable connectivity while keeping private financial information secure.',
     'Segmented the network with VLANs and dedicated SSIDs so guests and unauthorized users cannot reach or intercept client financial data, and secured wireless access with WPA3-Enterprise authentication backed by RADIUS.',
     'Built Zapier workflows for AI email triage, consolidating multiple email providers into one centralized dashboard, plus a loan pipeline workflow tracking the assigned employee, last update, and current stage of every loan.',
-    'Brought a commercial unit online end to end: connected the existing overhead coax from the unit to the electrical room',
+    "Brought a commercial unit online end to end: worked up in the roof space to connect the building's existing coax from the unit to the electrical room",
+    'Built and launched the company website, ameri-tide.com (Astro on Vercel)',
+    'Administer Microsoft Entra ID: users, licenses, groups and admin roles, with MFA enforced on staff sign-ins.',
+    "Set up Microsoft Bookings with each staff member's calendar and availability",
     'Built an Ethernet link-tester utility to trace unlabeled wall outlets',
     'Administer Microsoft 365 for the firm, including a SharePoint site with a Loans list and Loan Files library for tracking loans',
   ]) expect(text).toContain(s)
